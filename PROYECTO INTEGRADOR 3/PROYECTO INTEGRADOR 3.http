@@ -1,0 +1,6 @@
+@PROYECTO_INTEGRADOR_3_HostAddress = http://localhost:5102
+
+GET {{PROYECTO_INTEGRADOR_3_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
